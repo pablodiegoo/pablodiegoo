@@ -9,7 +9,7 @@
   <a href="https://github.com/pablodiegoo" title="GitHub Profile"><img width="20" src="svg/github.svg" alt="GitHub" /></a>&nbsp;
   <a href="https://codepen.io/pablodiegoo" title="CodePen"><img width="20" src="svg/codepen.svg" alt="CodePen" /></a>&nbsp;
   <a href="https://www.freecodecamp.org/fcc21bdd3b0-017c-4bcd-ac26-8f8191da73a8" title="freeCodeCamp"><img width="20" src="svg/freecodecamp.svg" alt="freeCodeCamp" /></a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://pablodiegoo.github.io/"><strong>Portfolio</strong></a>&nbsp;·&nbsp;
+  <a href="https://pablodiego.me/"><strong>Portfolio</strong></a>&nbsp;·&nbsp;
   <a href="https://www.kaggle.com/pablodiegoo"><strong>Kaggle</strong></a>&nbsp;·&nbsp;
   <a href="https://orcid.org/0009-0000-7422-980X"><strong>ORCID</strong></a>&nbsp;·&nbsp;
   <a href="http://lattes.cnpq.br/2639308457750524"><strong>Lattes</strong></a>
@@ -35,5 +35,5 @@
 </p>
 
 <p align="center">
-  <sub>Statistical graphics rendered in Edward Tufte grammar with <a href="https://github.com/pablodiegoo/dataprofile">DataProfile</a> · Full academic &amp; quantitative monograph at <a href="https://pablodiegoo.github.io/">pablodiegoo.github.io</a></sub>
+  <sub>Statistical graphics rendered in Edward Tufte grammar with <a href="https://github.com/pablodiegoo/dataprofile">DataProfile</a> · Full academic &amp; quantitative monograph at <a href="https://pablodiego.me/">pablodiego.me</a></sub>
 </p>
